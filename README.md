@@ -39,7 +39,6 @@ Actualmente aprendiendo ciberseguridad ofensiva, OSINT y threat intelligence mie
 
 ### 📫 Contacto
 
-**Email** — github.com/ElderArtemis
 
 <!---
 ElderArtemis/ElderArtemis is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
