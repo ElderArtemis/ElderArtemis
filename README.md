@@ -1,4 +1,4 @@
-# ElderArtemis
+
 
 **SysAdmin | DevSecOps | Building security tools**
 
@@ -36,8 +36,6 @@ Actualmente aprendiendo ciberseguridad ofensiva, OSINT y threat intelligence mie
 | **Infra Lab** | Cluster K8s de 4 nodos con GitOps completo — Harbor registry, ArgoCD, Nginx Ingress, Cloudflare DNS | Proxmox, K3s, Ansible, Terraform |
 
 ---
-
-### 📫 Contacto
 
 
 <!---
